@@ -20,14 +20,18 @@ $${\color{#67466c} .✦ ݁˖She\space ݁.\space ݁her\space ♡ \space ݁6/10⊹
 
 <div align="center">
 <details> <summary>$${\color{#67466c}𝄞⨾𓍢ִ໋\space info\space abt\space me,\space and\space boundaries!⊹ ࣪ ˖}$$</summary>
-
-\space 
+ 
+<img src="https://64.media.tumblr.com/a2671feb506767dc5c7b65f15a58252c/1138f00f041638a7-88/s250x400/41f4415cae056ae84a375d3a08cab3e5f936daab.gifv" width="120">
 
 $${\color{#67466c}╰┈➤\space I\space am\space kinda\space shy,\space and\space I\space will\space only\space talk\space when\space YOU\space are\space the\space one\space to\space approach\space me\space !}$$
 
-<img src="https://64.media.tumblr.com/a2671feb506767dc5c7b65f15a58252c/1138f00f041638a7-88/s250x400/41f4415cae056ae84a375d3a08cab3e5f936daab.gifv" width="120">
-
 $${\color{#67466c}⤷\space I'm\space friendly\space with\space everyone\space (˶ᵔ ᵕ ᵔ˶)}$$
+
+<img src="https://freepngimg.com/thumb/lilac/27642-8-lilac-clipart.png" width="140">
+
+$${\color{#67466c}I\space love\space all\space my\space fictional\space others\space, just\space like\space you\space do!ˎˊ˗}$$
+
+$${\color{#67466c}So\space please\space be\space kind\space and\space don't\space be\space rude/toxic\space towards\space me,\space we\space ar\spacee all\space equal\space !ˎˊ˗}$$
 
 <img src="https://64.media.tumblr.com/b52ef5f5136aa9bc467a45a5829c92de/1138f00f041638a7-e5/s250x400/19650a57adaffa5f8e0bad679a917c27a49f7b8e.gifv" width="140">
 
