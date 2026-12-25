@@ -32,8 +32,9 @@ meowmeow
 
 <div align="left">
 
-<img src="alastor" width="350"> [<img src="strawpage" width="300">](strawpage)
+<img src="https://github.com/user-attachments/assets/3740b516-1872-4a45-aac5-107da794227d" width="350"> [<img src="https://github.com/user-attachments/assets/d9520b7a-4ec6-4536-a867-2ef999b2993c" width="300">](https://github.com/PapaAudacity)
 </div>
+
 
 <div align="center">
 
@@ -42,7 +43,7 @@ meowmeow
 
 <div align="right">
  
-[<img src="ata link" width="350">](ata) <img src="https://github.com/user-attachments/assets/9b6573e8-e643-4f0d-bda2-f869895f068b" width="250">
+[<img src="https://github.com/user-attachments/assets/e53317e7-0f1d-4f30-a821-0b50be05a4d8" width="350">](https://github.com/PapaAudacity) <img src="https://github.com/user-attachments/assets/7939bfda-57c3-41ec-9e2f-dc5bff339a2c" width="250">
 </div>
 
 
