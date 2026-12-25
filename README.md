@@ -20,7 +20,7 @@ ${\color{#67466c}\text{ .✦ ݁˖She ݁. ݁her ♡  ݁6/10⊹ ࣪ ˖}}$
 </div>
 
 <div align="center">
-<details> <summary>$${\color{#67466c}𝄞⨾𓍢ִ໋\space info\space abt\space me,\space and\space boundaries!⊹ ࣪ ˖}$$</summary>
+<details> <summary>${\color{#67466c}\text{𝄞⨾𓍢ִ໋\ info abt me, and boundaries!⊹ ࣪ ˖}}$</summary>
  
 <img src="https://64.media.tumblr.com/a2671feb506767dc5c7b65f15a58252c/1138f00f041638a7-88/s250x400/41f4415cae056ae84a375d3a08cab3e5f936daab.gifv" width="120">
 
