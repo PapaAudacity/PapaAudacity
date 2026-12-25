@@ -1,18 +1,18 @@
  <img src="https://64.media.tumblr.com/02ee20f4faa07c9f79feb872f0612765/6b6cef5fada6f113-01/s2048x3072/4ac5a596529c6c264e435c9a963a1d47cf96133a.pnj" width="1000">
 
  <div align="center">
-<img src="https://github.com/user-attachments/assets/2abc7048-ae91-473e-98ed-f5a2847480a8" width="250">
+<img src="https://static.wikia.nocookie.net/cookierunkingdom/images/b/ba/Black_sapphire_illustration.png/revision/latest/scale-to-width-down/1200?cb=20250213083312" width="250">
  
  </div>
  
 <div align="center">
  
-$${\color{#67466c}◞\space ꒰\work\space in\space progress.}$$
+$${\color{#67466c}◞\space ꒰work\space in\space progress.}$$
 </div>
 
 <div align="center">
  
-<img src="https://64.media.tumblr.com/32e9152515a090794d77dc7704184ab4/64d229e8c99a32e7-ef/s2048x3072/9f64cefd9d3eab0e91706ca127436d248b1f12cd.pnj" width="500">
+<img src="https://64.media.tumblr.com/1e9a1a86e02105253d4057c868438ca2/6b6cef5fada6f113-fe/s2048x3072/ed6b7e0b237418e5baafed62eff08ee8dd0ab81f.gifv" width="500">
 
 </div>
 
