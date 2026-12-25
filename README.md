@@ -32,7 +32,7 @@ meowmeow
 
 <div align="left">
 
-<img src="https://github.com/user-attachments/assets/3740b516-1872-4a45-aac5-107da794227d" width="250"> [<img src="https://github.com/user-attachments/assets/d9520b7a-4ec6-4536-a867-2ef999b2993c" width="300">](https://github.com/PapaAudacity)
+<img src="https://github.com/user-attachments/assets/3740b516-1872-4a45-aac5-107da794227d" width="250"> [<img src="https://github.com/user-attachments/assets/d9520b7a-4ec6-4536-a867-2ef999b2993c" width="300">](https://github.com/PapaAudacity) <img src="https://static.vecteezy.com/system/resources/previews/048/397/504/non_2x/close-up-of-delicate-lilac-flowers-isolated-on-transparent-background-free-png.png" width="200"> 
 </div>
 
 
