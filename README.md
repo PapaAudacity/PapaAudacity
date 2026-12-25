@@ -25,9 +25,9 @@ $${\color{#67466c} .✦ ݁˖She\space ݁.\space ݁her\space ♡ \space ݁6/10⊹
 
 $${\color{#67466c}╰┈➤\space I\space am\space kinda\space shy,\space and\space I\space will\space only\space talk\space when\space YOU\space are\space the\space one\space to\space approach\space me\space !}$$
 
-<img src="https://64.media.tumblr.com/a2671feb506767dc5c7b65f15a58252c/1138f00f041638a7-88/s250x400/41f4415cae056ae84a375d3a08cab3e5f936daab.gifv" width="140">
+<img src="https://64.media.tumblr.com/a2671feb506767dc5c7b65f15a58252c/1138f00f041638a7-88/s250x400/41f4415cae056ae84a375d3a08cab3e5f936daab.gifv" width="120">
 
-$${\color{#67466c}⤷\space I'm\space friendly\space with\space everyone\space (⁠ㆁ⁠ω⁠ㆁ⁠) 
+$${\color{#67466c}⤷\space I'm\space friendly\space with\space everyone\space (˶ᵔ ᵕ ᵔ˶)}$$
 
 <img src="https://64.media.tumblr.com/b52ef5f5136aa9bc467a45a5829c92de/1138f00f041638a7-e5/s250x400/19650a57adaffa5f8e0bad679a917c27a49f7b8e.gifv" width="140">
 
