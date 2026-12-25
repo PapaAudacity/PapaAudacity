@@ -30,8 +30,6 @@ meowmeow
 
 .
 
-<img src="https://64.media.tumblr.com/14a60e42aba2a8d8a6ed8c238365d2dc/6b6cef5fada6f113-1d/s2048x3072/40471953107773a44478d5a9bd61eaa7f095796c.gifv" width="1000">
-
 <div align="left">
 
 <img src="alastor" width="350"> [<img src="strawpage" width="300">](strawpage)
@@ -47,7 +45,8 @@ meowmeow
 [<img src="ata link" width="350">](ata) <img src="https://github.com/user-attachments/assets/9b6573e8-e643-4f0d-bda2-f869895f068b" width="250">
 </div>
 
-<div align="right">
+
+<img src="https://64.media.tumblr.com/14a60e42aba2a8d8a6ed8c238365d2dc/6b6cef5fada6f113-1d/s2048x3072/40471953107773a44478d5a9bd61eaa7f095796c.gifv" width="1000">
  
 $${\color{#67466c}◞\space ꒰made\space by\space @strawberrymilkshxke.}$$
 </div>
