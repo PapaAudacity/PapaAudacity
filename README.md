@@ -27,7 +27,7 @@ ${\color{#67466c}\text{ .✦ ݁˖She ݁. ݁her ♡  ݁6/10⊹ ࣪ ˖}}$
 
 ${\color{#67466c}\text{╰┈➤ I am kinda shy, and I  will only talk when YOU are the one to approach me !}}$$
 
-${\color{#67466c}\text{⤷ I'm friendly with everyone (˶ᵔ ᵕ ᵔ˶)}$$
+${\color{#67466c}\text{⤷ I'm friendly with everyone (˶ᵔ ᵕ ᵔ˶)}}$$
 
 <img src="https://freepngimg.com/thumb/lilac/27642-8-lilac-clipart.png" width="100">
 
