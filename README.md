@@ -5,9 +5,12 @@
  
  </div>
  
-<div align="center">
+<div align="center"> 67466c
  
-$${\color{#67466c}◞\space ꒰Enzo\space ݁ ˖Ი𐑼⋆\space Yume   ♱ }$$
+${\color{#67466c}\text{◞ \  ꒰Enzo ݁ ˖Ი𐑼⋆ Yume   ♱ }}$
+
+$${\color{#67466c}◞ \  ꒰Enzo ݁ ˖Ი𐑼⋆ Yume   ♱ }$$
+
 $${\color{#67466c} .✦ ݁˖She\space ݁.\space ݁her\space ♡ \space ݁6/10⊹ ࣪ ˖}$$
 
 </div>
