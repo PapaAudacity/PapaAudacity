@@ -29,16 +29,12 @@ $${\color{#67466c}⤷\space I'm\space friendly\space with\space everyone\space (
 
 <img src="https://freepngimg.com/thumb/lilac/27642-8-lilac-clipart.png" width="140">
 
-$${\color{#67466c}I\space love\space all\space my\space fictional\space others\space, just\space like\space you\space do!ˎˊ˗}$$
+$${\color{#67466c}‪‪❤︎‬\space I\space love\space all\space my\space fictional\space others\space, just\space like\space you\space do!ˎˊ˗}$$
 
-$${\color{#67466c}So\space please\space be\space kind\space and\space don't\space be\space rude/toxic\space towards\space me,\space we\space ar\spacee all\space equal\space !ˎˊ˗}$$
+$${\color{#67466c}₊⊹ So\space please\space be\space kind\space and\space don't\space be\space rude\space or\space toxic\space towards\space me,\space we\space ar\spacee all\space equal\space !ˎˊ˗}$$
 
 <img src="https://64.media.tumblr.com/b52ef5f5136aa9bc467a45a5829c92de/1138f00f041638a7-e5/s250x400/19650a57adaffa5f8e0bad679a917c27a49f7b8e.gifv" width="140">
 
-
-I'm kinda shy and I'll only talk unless YOU'RE the one to approach me. 
-I'm friendly with everyone (⁠ㆁ⁠ω⁠ㆁ⁠) 
-I love all my fictional others, just like you do! So please be kind and don't be rude/toxic towards me, we are all equal !
 
 </details> </div>
 
