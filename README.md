@@ -39,7 +39,7 @@ meowmeow
 
 <div align="center">
 
-<img src="https://64.media.tumblr.com/1ebf9e095011477403489416b14cd1de/d5fb3c05e7c3fccc-b8/s2048x3072/53752b42c7b7c6b5de2cce9583b9cc16aa535e9a.pnj" width="700">
+<img src="https://64.media.tumblr.com/5ad2075e7b50537208c599156ba84046/6b6cef5fada6f113-cc/s2048x3072/c421ace1e73d623ca4963e2224633cfd94a5de33.pnj" width="700">
 </div>
 
 <div align="right">
