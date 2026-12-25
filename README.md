@@ -28,7 +28,6 @@ meowmeow
 <img src="https://64.media.tumblr.com/27bd4c9869058c6ad4e1091d8b8e5dc3/6b6cef5fada6f113-c6/s2048x3072/a84eef326e80ff2fde582b0b80c7c1dc59433276.pnj" width="700">
 </div>
 
-.
 
 <div align="left">
 
@@ -44,6 +43,11 @@ meowmeow
 <div align="right">
  
 <img src="https://static.vecteezy.com/system/resources/previews/047/827/086/non_2x/lavender-flower-on-transparent-background-free-png.png" width="200"> [<img src="https://github.com/user-attachments/assets/e53317e7-0f1d-4f30-a821-0b50be05a4d8" width="400">](https://github.com/PapaAudacity) <img src="https://github.com/user-attachments/assets/7939bfda-57c3-41ec-9e2f-dc5bff339a2c" width="200">
+</div>
+
+<div align="center">
+
+<img src="https://64.media.tumblr.com/8e55597b1376cb95b9c797ed00861cd2/be3a53a5b990a396-d1/s2048x3072/aae1dca5acb9e16d3ee018b81036643ab22a6c40.pnj" width="450">
 </div>
 
 <div align="center">
