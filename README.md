@@ -20,8 +20,14 @@ $${\color{#67466c} .✦ ݁˖She\space ݁.\space ݁her\space ♡ \space ݁6/10⊹
 
 <div align="center">
 <details> <summary>$${\color{#67466c}𝄞⨾𓍢ִ໋\space info\space abt\space me,\space and\space boundaries!⊹ ࣪ ˖}$$</summary>
- 
-meowmeow
+
+\space 
+
+$${\color{#67466c}╰┈➤\space I\space am\space kinda\space shy,\space and\space I\space will\space only\space talk\space when\space YOU\space are\space the\space one\space to\space approach\space me\space !}$$
+
+I'm kinda shy and I'll only talk unless YOU'RE the one to approach me. 
+I'm friendly with everyone (⁠ㆁ⁠ω⁠ㆁ⁠) 
+I love all my fictional others, just like you do! So please be kind and don't be rude/toxic towards me, we are all equal !
 
 </details> </div>
 
