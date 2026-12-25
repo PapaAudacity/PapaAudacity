@@ -43,7 +43,7 @@ meowmeow
 
 <div align="right">
  
-<img src="https://static.vecteezy.com/system/resources/previews/047/827/086/non_2x/lavender-flower-on-transparent-background-free-png.png" width="200"> [<img src="https://github.com/user-attachments/assets/e53317e7-0f1d-4f30-a821-0b50be05a4d8" width="400">](https://github.com/PapaAudacity) <img src="https://github.com/user-attachments/assets/7939bfda-57c3-41ec-9e2f-dc5bff339a2c" width="200">
+<img src="https://static.vecteezy.com/system/resources/previews/047/827/086/non_2x/lavender-flower-on-transparent-background-free-png.png" width="200" height="200"> [<img src="https://github.com/user-attachments/assets/e53317e7-0f1d-4f30-a821-0b50be05a4d8" width="400">](https://github.com/PapaAudacity) <img src="https://github.com/user-attachments/assets/7939bfda-57c3-41ec-9e2f-dc5bff339a2c" width="200">
 </div>
 
 <div align="center">
