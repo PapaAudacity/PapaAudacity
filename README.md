@@ -1,4 +1,4 @@
- <img src="https://github.com/user-attachments/assets/91c2fced-a3b9-408a-8508-c71b5ca49d2b" width="1000">
+ <img src="https://64.media.tumblr.com/02ee20f4faa07c9f79feb872f0612765/6b6cef5fada6f113-01/s2048x3072/4ac5a596529c6c264e435c9a963a1d47cf96133a.pnj" width="1000">
 
  <div align="center">
 <img src="https://github.com/user-attachments/assets/2abc7048-ae91-473e-98ed-f5a2847480a8" width="250">
@@ -7,10 +7,7 @@
  
 <div align="center">
  
-$${\color{#ff0056}◞\space ꒰\space I\space do\space not\space support\space my\space f/os\space actions.\space𐑺}$$
-$${\color{#ff0056}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
-$${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀₊:\space    :\space („ᵕᴗᵕ„):\space :strawberry::syringe:}$$
-
+$${\color{#67466c}◞\space ꒰\work\space in\space progress.}$$
 </div>
 
 <div align="center">
@@ -30,4 +27,4 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 [<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymilkshxke.atabook.org) <img src="https://github.com/user-attachments/assets/9b6573e8-e643-4f0d-bda2-f869895f068b" width="250">
 </div>
 
-<img src="https://github.com/user-attachments/assets/d8b24c09-4590-4b7f-b0ec-78f89f8fe265" width="1000">
+<img src="https://64.media.tumblr.com/14a60e42aba2a8d8a6ed8c238365d2dc/6b6cef5fada6f113-1d/s2048x3072/40471953107773a44478d5a9bd61eaa7f095796c.gifv" width="1000">
