@@ -24,15 +24,17 @@ ${\color{#67466c}\text{ .✦ ݁˖She ݁. ݁her ♡  ݁6/10⊹ ࣪ ˖}}$
  
 <img src="https://64.media.tumblr.com/a2671feb506767dc5c7b65f15a58252c/1138f00f041638a7-88/s250x400/41f4415cae056ae84a375d3a08cab3e5f936daab.gifv" width="120">
 
-$${\color{#67466c}╰┈➤\space I\space am\space kinda\space shy,\space and\space I\space will\space only\space talk\space when\space YOU\space are\space the\space one\space to\space approach\space me\space !}$$
+${\color{#67466c}\text{}}$
 
-$${\color{#67466c}⤷\space I'm\space friendly\space with\space everyone\space (˶ᵔ ᵕ ᵔ˶)}$$
+${\color{#67466c}\text{╰┈➤ I am kinda shy, and I  will only talk when YOU are the one to approach me !}}$$
+
+${\color{#67466c}\text{⤷ I'm friendly with everyone (˶ᵔ ᵕ ᵔ˶)}$$
 
 <img src="https://freepngimg.com/thumb/lilac/27642-8-lilac-clipart.png" width="100">
 
-$${\color{#67466c}‪‪❤︎‬\space I\space love\space all\space my\space fictional\space others\space, just\space like\space you\space do!ˎˊ˗}$$
+${\color{#67466c}\text{‪‪❤︎‬ I love all my fictional others , just like you do!ˎˊ˗}}$$
 
-$${\color{#67466c}₊⊹ So\space please\space be\space kind\space and\space don't\space be\space rude\space or\space toxic\space towards\space me,\space we\space are\space all\space equal\space !ˎˊ˗}$$
+${\color{#67466c}\text{₊⊹ So please be kind and don't be rude or toxic towards me, we are all equal !ˎˊ˗}}$$
 
 <img src="https://64.media.tumblr.com/b52ef5f5136aa9bc467a45a5829c92de/1138f00f041638a7-e5/s250x400/19650a57adaffa5f8e0bad679a917c27a49f7b8e.gifv" width="140">
 
