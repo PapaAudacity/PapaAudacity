@@ -19,7 +19,7 @@ $${\color{#67466c} .✦ ݁˖She\space ݁.\space ݁her\space ♡ \space ݁6/10⊹
 </div>
 
 <div align="center">
-<details> <summary>$${\color{#67466c}WORK\space IN\space PROGRESS}$$</summary>
+<details> <summary>$${\color{#67466c}𝄞⨾𓍢ִ໋\space info\space abt\space me,\space and\space boundaries!⊹ ࣪ ˖}$$</summary>
  
 meowmeow
 
