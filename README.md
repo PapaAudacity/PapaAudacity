@@ -8,8 +8,8 @@
 <div align="center">
  
 $${\color{#67466c}◞\space ꒰Enzo\space ݁ ˖Ი𐑼⋆\space Yume⠀ ⠀♱ ⠀}$$
-
 $${\color{#67466c} .✦ ݁˖She\space ݁.\space ݁her\space   𑣲\space ݁6/10⊹ ࣪ ˖}$$
+
 </div>
 
 <div align="center">
