@@ -4,6 +4,6 @@
 
 <img src="https://media.tenor.com/SaSEZZi1EOwAAAAM/papa-audacity-gta-6.gif" width="500">
 
-<img src="https://media.tenor.com/m/AODpp9nlmhcAAAAd/audacity-gta-6.gif" width="500">
+<img src="https://media1.tenor.com/m/AODpp9nlmhcAAAAd/audacity-gta-6.gif" width="500">
 
 </div>
